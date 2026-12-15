@@ -19,7 +19,7 @@ module.exports = {
         {
           from: 'public',
           globOptions: {
-            ignore: ['**/index.html'], // чтобы index.html не скопировался дважды
+            ignore: ['**/index.html'], 
           },
         },
       ],
