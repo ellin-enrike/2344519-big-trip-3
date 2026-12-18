@@ -157,7 +157,6 @@ function createEditPointTemplate() {
     </form>
   </li>`;
 }
-
 export default class EditPointView {
   getTemplate() {
     return createEditPointTemplate();
