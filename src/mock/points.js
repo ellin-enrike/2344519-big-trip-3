@@ -30,11 +30,11 @@ const generatePoint = (index) => {
     id: String(index),
     type,
     destination: getRandomElement(destinations).id,
-    date_from: dateFrom,
-    date_to: dateTo,
-    base_price: getRandomInteger(2000, 9000),
+    dateFrom: dateFrom,
+    dateTo: dateTo,
+    basePrice: getRandomInteger(2000, 9000),
     offers: selectedOffers,
-    is_favorite: Math.random() > 0.5,
+    isFavorite: Math.random() > 0.5,
   };
 };
 

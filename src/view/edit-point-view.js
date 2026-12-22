@@ -5,9 +5,9 @@ const POINT_TYPES = ['taxi', 'bus', 'train', 'ship', 'drive', 'flight', 'check-i
 const BLANK_POINT = {
   type: 'flight',
   destination: null,
-  date_from: '',
-  date_to: '',
-  base_price: 0,
+  dateFrom: '',
+  dateTo: '',
+  basePrice: 0,
   offers: [],
 };
 
