@@ -1,13 +1,10 @@
 import { createElement } from '../render.js';
+import { pad, capitalize } from '../utils.js';
+import { MONTHS } from '../consts.js';
 
-const MONTHS = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
 const MINUTES_IN_HOUR = 60;
 const MINUTES_IN_DAY = 1440;
 const MS_IN_MINUTE = 60000;
-
-const pad = (number) => String(number).padStart(2, '0');
-
-const capitalize = (text) => text.charAt(0).toUpperCase() + text.slice(1);
 
 const getDateLabel = (isoDate) => {
   const date = new Date(isoDate);

@@ -1,27 +1,6 @@
 import { createElement } from '../render.js';
-
-const POINT_TYPES = ['taxi', 'bus', 'train', 'ship', 'drive', 'flight', 'check-in', 'sightseeing', 'restaurant'];
-
-const BLANK_POINT = {
-  type: 'flight',
-  destination: null,
-  dateFrom: '',
-  dateTo: '',
-  basePrice: 0,
-  offers: [],
-};
-
-const pad = (number) => String(number).padStart(2, '0');
-
-const formatDate = (isoDate) => {
-  if (!isoDate) {
-    return '';
-  }
-  const date = new Date(isoDate);
-  return `${pad(date.getDate())}/${pad(date.getMonth() + 1)}/${String(date.getFullYear()).slice(-2)} ${pad(date.getHours())}:${pad(date.getMinutes())}`;
-};
-
-const capitalize = (text) => text.charAt(0).toUpperCase() + text.slice(1);
+import { POINT_TYPES, BLANK_POINT } from '../consts.js';
+import { formatDate, capitalize, } from '../utils.js';
 
 const createTypeItemsTemplate = (currentType) => POINT_TYPES.map((type) => `
   <div class="event__type-item">

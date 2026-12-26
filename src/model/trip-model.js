@@ -12,7 +12,7 @@ export default class TripModel {
   getOffers = () => this.modelOffers;
 
   getDestinationById(id) {
-    return this.modelDestinations.find((dest) => dest.id === id);
+    return this.modelDestinations.find((destination) => destination.id === id);
   }
 
   getOffersByType(type) {

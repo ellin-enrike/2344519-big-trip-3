@@ -1,13 +1,7 @@
 import { destinations } from './destinations.js';
 import { offers } from './offers.js';
-
-const POINT_TYPES = ['taxi', 'bus', 'train', 'ship', 'drive', 'flight', 'check-in', 'sightseeing', 'restaurant'];
-
-const getRandomInteger = (minValue, maxValue) => {
-  const lower = Math.ceil(Math.min(minValue, maxValue));
-  const upper = Math.floor(Math.max(minValue, maxValue));
-  return Math.floor(Math.random() * (upper - lower + 1)) + lower;
-};
+import { POINT_TYPES } from '../consts.js';
+import { getRandomInteger } from '../utils.js';
 
 const getRandomElement = (items) => items[getRandomInteger(0, items.length - 1)];
 
