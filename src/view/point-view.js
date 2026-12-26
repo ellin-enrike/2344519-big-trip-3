@@ -51,7 +51,7 @@ const createSelectedOffersTemplate = (offers, selectedIds) =>
     .join('');
 
 function createPointTemplate({ point, destination, offers }) {
-  const { type, date_from: dateFrom, date_to: dateTo, base_price: basePrice, offers: selectedOffers, is_favorite: isFavorite } = point;
+  const { type, dateFrom: dateFrom, dateTo: dateTo, basePrice: basePrice, offers: selectedOffers, isFavorite: isFavorite } = point;
   const destinationName = destination ? destination.name : '';
   const favoriteClass = isFavorite ? 'event__favorite-btn--active' : '';
 

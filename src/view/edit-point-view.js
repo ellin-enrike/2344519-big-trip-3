@@ -69,7 +69,8 @@ const createDestinationTemplate = (destination) => {
 };
 
 const createEditPointTemplate = ({ point, destination, offers, destinations }) => {
-  const { type, date_from: dateFrom, date_to: dateTo, base_price: basePrice, offers: selectedOffers } = point;
+
+  const { type, dateFrom: dateFrom, dateTo: dateTo, basePrice: basePrice, offers: selectedOffers } = point;
 
   const offersTemplate = createOffersTemplate(offers, selectedOffers);
   const destinationTemplate = createDestinationTemplate(destination);
